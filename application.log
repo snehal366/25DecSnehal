@@ -1,0 +1,38 @@
+2025-12-25 14:32:43,346  INFO [main] SauceDemo1:38 - Browser is opened
+2025-12-25 14:32:43,430  INFO [main] SauceDemo1:42 - Browser is maximized
+2025-12-25 14:32:47,123  INFO [main] SauceDemo1:45 - URL is opened
+2025-12-25 14:32:47,753  INFO [main] SauceDemo1:54 - Username is entered
+2025-12-25 14:32:47,907  INFO [main] SauceDemo1:57 - Password is entered
+2025-12-25 14:32:48,196  INFO [main] SauceDemo1:60 - Clicked on login button
+2025-12-25 14:32:48,644  INFO [main] SauceDemo1:20 - apply the validation
+2025-12-25 14:32:49,116  INFO [main] SauceDemo1:70 - browser is closed
+2025-12-25 14:32:50,752  INFO [main] SauceDemo1:38 - Browser is opened
+2025-12-25 14:32:50,823  INFO [main] SauceDemo1:42 - Browser is maximized
+2025-12-25 14:32:54,826  INFO [main] SauceDemo1:45 - URL is opened
+2025-12-25 14:32:55,320  INFO [main] SauceDemo1:54 - Username is entered
+2025-12-25 14:32:55,467  INFO [main] SauceDemo1:57 - Password is entered
+2025-12-25 14:32:55,717  INFO [main] SauceDemo1:60 - Clicked on login button
+2025-12-25 14:32:56,001  INFO [main] SauceDemo1:23 - clicked on menu button
+2025-12-25 14:32:56,300  INFO [main] SauceDemo1:26 - clicked on logoUt button
+2025-12-25 14:32:56,498  INFO [main] SauceDemo1:30 - apply the validation
+2025-12-25 14:32:57,020  INFO [main] SauceDemo1:70 - browser is closed
+2025-12-25 14:32:58,666  INFO [main] SauceDemo1:38 - Browser is opened
+2025-12-25 14:32:58,736  INFO [main] SauceDemo1:42 - Browser is maximized
+2025-12-25 14:33:02,366  INFO [main] SauceDemo1:45 - URL is opened
+2025-12-25 14:33:02,848  INFO [main] SauceDemo1:54 - Username is entered
+2025-12-25 14:33:03,030  INFO [main] SauceDemo1:57 - Password is entered
+2025-12-25 14:33:03,297  INFO [main] SauceDemo1:60 - Clicked on login button
+2025-12-25 14:33:03,530  INFO [main] SauceDemo1:28 - Bag product will get selected
+2025-12-25 14:33:03,862  INFO [main] SauceDemo1:35 - actual product->1
+2025-12-25 14:33:03,862  INFO [main] SauceDemo1:37 - apply validation
+2025-12-25 14:33:04,338  INFO [main] SauceDemo1:70 - browser is closed
+2025-12-25 14:33:05,995  INFO [main] SauceDemo1:38 - Browser is opened
+2025-12-25 14:33:06,076  INFO [main] SauceDemo1:42 - Browser is maximized
+2025-12-25 14:33:09,785  INFO [main] SauceDemo1:45 - URL is opened
+2025-12-25 14:33:10,274  INFO [main] SauceDemo1:54 - Username is entered
+2025-12-25 14:33:10,453  INFO [main] SauceDemo1:57 - Password is entered
+2025-12-25 14:33:10,742  INFO [main] SauceDemo1:60 - Clicked on login button
+2025-12-25 14:33:11,351  INFO [main] SauceDemo1:28 - All products will get selected
+2025-12-25 14:33:11,735  INFO [main] SauceDemo1:36 - actual product->3
+2025-12-25 14:33:11,735  INFO [main] SauceDemo1:38 - apply validation
+2025-12-25 14:33:12,206  INFO [main] SauceDemo1:70 - browser is closed
